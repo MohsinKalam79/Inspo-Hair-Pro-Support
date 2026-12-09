@@ -35,14 +35,9 @@ You can also send a message from **Contact Us** inside the app.
 * Version: 1.0.5
 * Platform: iOS
 * Website: [inspohair.com](https://inspohair.com)
-* Built by: [Maze Digitals](https://mazedigitals.com/)
 
 ---
 
 ## ❤️ We’re Listening
 
 If you love the app or have feedback to share, we’d love to hear from you. Your suggestions help us improve and serve salons better.
-
----
-
-**Developed with <3 by [Maze Digitals](https://mazedigitals.com/)**
