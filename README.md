@@ -25,6 +25,12 @@ No problem — reach out to us!
 **Website:**
 [https://inspohair.com](https://inspohair.com)
 
+**Developer and Support Phone:**
+[+1 (509) 705-6333](tel:+15097056333)
+
+**Developer and Support Email:**
+[mohsinkalam79@gmail.com](mailto:mohsinkalam79@gmail.com)
+
 You can also send a message from **Contact Us** inside the app.
 
 ---
@@ -35,6 +41,8 @@ You can also send a message from **Contact Us** inside the app.
 * Version: 1.0.5
 * Platform: iOS
 * Website: [inspohair.com](https://inspohair.com)
+* Developer and Support: [+1 (509) 705-6333](tel:+15097056333)
+* Developer and Support Email: [mohsinkalam79@gmail.com](mailto:mohsinkalam79@gmail.com)
 
 ---
 
